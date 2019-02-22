@@ -34,10 +34,10 @@ Install and setup:
 4. start-yarn-sh
 5. jps
 6. Pushed local text file to hdfs.
-   Copy form local to hadoop: **hdfs dfs -copyFromLocal <localsrc> <hdfsdes>
-7. Used below command and jar to count the words in both the files 
-   hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.8.1.jar wordcount <hdfsinputfilepath>
-   <hdfsoutoutfilepath>
+   Copy form local to hadoop: hdfs dfs -copyFromLocal localpath hdfspath
+7. Used below command and jar to count the words in both the files: 
+   hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.8.1.jar wordcount hdfsinputfilepath
+   hdfsoutoutfilepath
 
 **Steps to be followed for word count using Spark:**
 1. Pushed extracted hashtags and URLS files to hdfs
