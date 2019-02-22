@@ -32,21 +32,18 @@ c. Python
 
 **Steps to be followed for Hadoop tweets count:**
 
-1. We have used python language and tweepy library for extracting tweets from twitter API. (command used to install tweepy is “pip install tweepy” (Refer file with filename “sample.py” for python code). 
-               Command to run python code: python <sample.py>
-2. We have extracted Urls and hashtags from the collected tweets data (Refer file with filename “sample.py” for python code).
-3. Later we pushed this input file from local to Hadoop file system using below command.
+1. Imported around 250K tweets from twitter streaming API using tweepy library (Refer file with filename “getTweets.py” for python code).
+2. Extracted Urls and hashtags from the collected tweets data and stored in text file(extractedHashtags.tx and extractedURLs.txt) (Refer file with filename “parseTweets.py” for python code).
+4. Navigate to hadoop directory and run below commands to start hadoop:
+3. start-dfs-sh
+4. start-yarn-sh
+5. jps
+3. Pushed local text file to hdfs.
 Copy form local to hadoop: hdfs dfs -copyFromLocal <localsrc> <hdfsdes>
-7. Now we should run “WordCount” to get the output file with word count. For this we have used already existing mapreduce wordwount code under Hadoop, refer below command for the same:
+7. Used below command and jar to count the words in both the files
 a. hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.8.1.jar wordcount <hdfsinputfilepath> <hdfsoutoutfilepath>
-8. We have GUI where we can view what are all things internally happening inside Hadoop and to access that connect to your localhost port
-a. You can view your port number under “core.txt”.
-b. To make this port up and running first we need to start Hadoop which will help us to start NameNode, DataNode, SecondayNameNode, ResourceManager and NodeManager using below commands:
-1. start-dfs-sh
-2. start-yarn-sh
-3. jps
-c. For me it is “localhost:50070” and now your turn!!
 
 **Steps to be followed for Spark tweets count:**
- Write for spark
+
+
 
