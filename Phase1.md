@@ -44,6 +44,17 @@ Copy form local to hadoop: hdfs dfs -copyFromLocal <localsrc> <hdfsdes>
 a. hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.8.1.jar wordcount <hdfsinputfilepath> <hdfsoutoutfilepath>
 
 **Steps to be followed for Spark tweets count:**
+1. Pushed extracted hashtags and URLS files to hdfs
 
+![InputFiles](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-1/Screenshots/input_files_onHDFS.png)
 
+2. Run below code on Scala
 
+![ScalaCode](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-1/Screenshots/scala_code.png)
+
+3. Output folders are generated along with output files with word count inside it
+![Output folder](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-1/Screenshots/OutputFolders.png)
+
+![URLCount](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-1/Screenshots/URLsCountFile.png)
+
+![Hashtag count](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-1/Screenshots/hashtagsCountFile.png)
