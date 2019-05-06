@@ -37,7 +37,7 @@ Collected Tweets using Twitter’s Streaming APIs for Avengers (around 100K Twee
 
 ![](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-2/Screenshots/Query/query2.png)
 
-https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-2/Screenshots/Visualization/query8.PNG
+![](https://github.com/NehaNavgale/TwitterDataAnalysis/blob/master/Phase-2/Screenshots/Visualization/query8.PNG)
 
 3. Number of tweets for each characters of Avengers
 
