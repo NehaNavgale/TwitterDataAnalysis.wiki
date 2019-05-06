@@ -28,7 +28,7 @@ Python
 1. Designed Python Flask application and used tweepy library to fetch Tweets (approx. 50K) from Twitter’s Streaming APIs. We have fetched tweets for **Avengers**.
 2. Performed analysis on Tweets data and came up with 10 queries to extract meaningful information from tweets.
 3. Used pyspark library to create tweets view in Spark SQL, execute queries on view and generated the output.
-4. Output is sent in json format to Angular 7 frontend application to draw visualization.
+4. Built API and output is sent in json format to Angular 7 frontend application to draw visualization.
 
 **Frontend**
 
