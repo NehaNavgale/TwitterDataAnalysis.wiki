@@ -27,5 +27,23 @@ Collected Tweets using Twitter’s Streaming APIs for Avengers (around 100K Twee
 
 **Queries**
 
-1. 
+1. Number of tweets for Avengers from each location
+
+2. Number of Tweets for each Avenger Movie 
+
+3. Number of tweets for each characters of Avengers
+
+4. Number of tweets posted from device
+
+5. Number of tweets in each language
+
+6. Trend of tweets over the years
+
+7. Sentiment Analysis on Avengers
+
+8. Hashtags used for Avengers
+
+9. Number of tweets for Avengers: End Game from different Locations
+
+10. Number of tweets before and after the release of Avengers: End Game
 
