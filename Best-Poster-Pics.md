@@ -1,1 +1,1 @@
-Best Poster
+Won Best Poster Award
